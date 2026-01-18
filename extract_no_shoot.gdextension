@@ -1,0 +1,13 @@
+[configuration]
+entry_symbol = "extract_no_shoot_library_init"
+compatibility_minimum = "4.3"
+
+[libraries]
+windows.debug.x86_64 = "res://addons/native/bin/extract_no_shoot.dll"
+windows.release.x86_64 = "res://addons/native/bin/extract_no_shoot.dll"
+
+linux.debug.x86_64 = "res://addons/native/bin/libextract_no_shoot.so"
+linux.release.x86_64 = "res://addons/native/bin/libextract_no_shoot.so"
+
+macos.debug = "res://addons/native/bin/libextract_no_shoot.framework"
+macos.release = "res://addons/native/bin/libextract_no_shoot.framework"

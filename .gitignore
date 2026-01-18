@@ -1,0 +1,40 @@
+# Godot Engine
+.godot/
+*.uid
+
+# GDExtension binaries
+addons/native/bin/*.dll
+addons/native/bin/*.so
+addons/native/bin/*.framework
+
+# Build artifacts
+*.obj
+*.lib
+*.exp
+*.pdb
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary files
+*.tmp
+*.bak
+
+# Documentation (keep out of version control)
+*_Quick_Start.md
+ExtractNoShoot_Development_Guide.md
+
+# Export files
+export_presets.cfg
+*.pck
+*.zip
+
+# Shader cache
+shader_cache/
